@@ -12,7 +12,7 @@ import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/Nav
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
-import { Award, TrendingUp, Users, Zap, Camera, Video, BarChart } from "lucide-react";
+import { Award, TrendingUp, Users, Zap, Camera, Video, BarChart, Bot, Sparkles, Wand2 } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -32,14 +32,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
-        {
-          name: "Services",          id: "#about"},
-        {
-          name: "Portfolio",          id: "#features"},
-        {
-          name: "Testimonials",          id: "#testimonials"},
-        {
-          name: "Contact",          id: "#contact"},
+        { name: "Services", id: "#about" },
+        { name: "Portfolio", id: "#features" },
+        { name: "Testimonials", id: "#testimonials" },
+        { name: "Contact", id: "#contact" },
       ]}
       brandName="UGC Creator Hub"
     />
@@ -47,13 +43,11 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
-      background={{
-        variant: "gradient-bars"}}
-      title="Create UGC Videos That Convert"
-      description="Boost your brand presence with authentic, high-converting video content created by professional UGC creators. We deliver quality, speed, and results."
+      background={{ variant: "gradient-bars" }}
+      title="Générateur de vidéos UGC IA illimité"
+      description="Créez des vidéos UGC authentiques à volonté avec notre IA de pointe. Qualité professionnelle, résultats garantis et rapidité de production inégalée pour votre marque."
       buttons={[
-        {
-          text: "Get Your UGC Strategy",          href: "#contact"},
+        { text: "Essayer le générateur", href: "#contact" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/man-developing-photos-darkroom-side-view_23-2149893870.jpg"
     />
@@ -62,9 +56,10 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <TextSplitAbout
       useInvertedBackground={false}
-      title="Authentic Content, Real Results"
+      title="La révolution de la création UGC"
       description={[
-        "Our UGC creators craft visual stories that feel native to social platforms. We specialize in building trust between brands and communities through authentic video content.",        "With deep understanding of trends and algorithm performance, we create assets designed to stop the scroll and drive measurable conversions."]}
+        "Oubliez les contraintes logistiques. Notre IA génère des concepts et des scripts UGC sur mesure, conçus pour engager votre audience et booster vos ventes.",        "Adaptez votre stratégie de contenu en temps réel grâce à notre solution de création illimitée."
+      ]}
     />
   </div>
 
@@ -73,21 +68,13 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       features={[
-        {
-          title: "Scripting & Ideation",          description: "Custom hooks and narratives designed for engagement.",          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photos-her-business-with-kitchenware_23-2149060801.jpg",          buttonIcon: Zap,
-        },
-        {
-          title: "Production & Filming",          description: "Professional quality captures with mobile-first aesthetic.",          imageSrc: "http://img.b2bpic.net/free-photo/old-woman-with-disability-holding-green-screen-digital-tablet-senior-person-sitting-wheelchair-using-blank-copy-space-with-isolated-chroma-key-mock-up-background-display_482257-39047.jpg",          buttonIcon: Camera,
-        },
-        {
-          title: "Editing & Optimization",          description: "Dynamic cuts optimized for platform algorithms.",          imageSrc: "http://img.b2bpic.net/free-photo/worker-providing-live-chat-support-typing-keyboard-handling-clients-complaints-call-center-agent_482257-136069.jpg",          buttonIcon: Video,
-        },
-        {
-          title: "Performance Strategy",          description: "Iterative testing for consistent conversion growth.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cosmetics-with-lipstick_23-2149234344.jpg",          buttonIcon: BarChart,
-        },
+        { title: "Génération IA Illimitée", description: "Produisez autant de vidéos que nécessaire sans friction.", buttonIcon: Bot },
+        { title: "Scripts Optimisés", description: "Des hooks créés pour captiver dès la première seconde.", buttonIcon: Wand2 },
+        { title: "Authenticité UGC", description: "Un rendu naturel qui semble fait par un vrai humain.", buttonIcon: Sparkles },
+        { title: "Performance Analytique", description: "Mesurez l'impact et itérez instantanément.", buttonIcon: BarChart },
       ]}
-      title="Our Creative Workflow"
-      description="Comprehensive production pipeline to ensure high-impact results for your brand."
+      title="Technologie UGC"
+      description="Une suite complète pour automatiser et scaler votre production vidéo."
     />
   </div>
 
@@ -95,10 +82,9 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="split"
       useInvertedBackground={false}
-      names={[
-        "InnovateLab",        "GrowthCo",        "StartupXYZ",        "DigitalReach",        "BrandFocus",        "ScaleTech",        "PrimeMarketing"]}
-      title="Trusted by Growing Brands"
-      description="Collaborating with forward-thinking businesses to scale their social reach."
+      names={["InnovateLab", "GrowthCo", "StartupXYZ", "DigitalReach", "BrandFocus", "ScaleTech", "PrimeMarketing"]}
+      title="Propulsé par la donnée"
+      description="Collaborant avec des marques leaders pour transformer leur présence sur les réseaux."
     />
   </div>
 
@@ -108,38 +94,27 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={true}
       metrics={[
-        {
-          id: "m1",          icon: Award,
-          title: "Projects Delivered",          value: "500+"},
-        {
-          id: "m2",          icon: TrendingUp,
-          title: "Average ROAS",          value: "4.2x"},
-        {
-          id: "m3",          icon: Users,
-          title: "Happy Brands",          value: "85+"},
+        { id: "m1", icon: Award, title: "Vidéos Créées", value: "5000+" },
+        { id: "m2", icon: TrendingUp, title: "Gain Productivité", value: "80%" },
+        { id: "m3", icon: Users, title: "Marques Satisfaites", value: "200+" },
       ]}
-      title="Proven Impact"
-      description="Numbers speak for our performance-driven approach."
+      title="Impact mesurable"
+      description="Augmentez votre volume de production sans augmenter vos ressources."
     />
   </div>
 
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardTwelve
       useInvertedBackground={false}
-      cardTag="Testimonials"
+      cardTag="Clients"
       testimonials={[
-        {
-          id: "1",          name: "Sarah Johnson",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-successful-entrepreneur_1098-3855.jpg"},
-        {
-          id: "2",          name: "Michael Chen",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-cute-smiling-boy-cafe_23-2148436234.jpg"},
-        {
-          id: "3",          name: "Emily Rodriguez",          imageSrc: "http://img.b2bpic.net/free-photo/young-man-sad-expression_1194-2827.jpg"},
-        {
-          id: "4",          name: "David Kim",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-woman-with-laptop-cafe-after-shopping_23-2147786876.jpg"},
-        {
-          id: "5",          name: "Jessica Lee",          imageSrc: "http://img.b2bpic.net/free-photo/modern-office-confident-woman-works-creatively-professionally-exuding-innovation_1258-296528.jpg"},
+        { id: "1", name: "Sarah Johnson", imageSrc: "http://img.b2bpic.net/free-photo/close-up-successful-entrepreneur_1098-3855.jpg" },
+        { id: "2", name: "Michael Chen", imageSrc: "http://img.b2bpic.net/free-photo/portrait-cute-smiling-boy-cafe_23-2148436234.jpg" },
+        { id: "3", name: "Emily Rodriguez", imageSrc: "http://img.b2bpic.net/free-photo/young-man-sad-expression_1194-2827.jpg" },
+        { id: "4", name: "David Kim", imageSrc: "http://img.b2bpic.net/free-photo/cheerful-woman-with-laptop-cafe-after-shopping_23-2147786876.jpg" },
+        { id: "5", name: "Jessica Lee", imageSrc: "http://img.b2bpic.net/free-photo/modern-office-confident-woman-works-creatively-professionally-exuding-innovation_1258-296528.jpg" },
       ]}
-      cardTitle="Client Stories"
+      cardTitle="Témoignages"
       cardAnimation="slide-up"
     />
   </div>
@@ -149,15 +124,12 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       faqs={[
-        {
-          id: "q1",          title: "How long until delivery?",          content: "Our typical turnaround is 3-5 business days after product arrival."},
-        {
-          id: "q2",          title: "Do I provide products?",          content: "Yes, product shipping is required for authentic, hands-on video creation."},
-        {
-          id: "q3",          title: "Can you handle editing?",          content: "We offer full-service production including professional editing and hook optimization."},
+        { id: "q1", title: "C'est vraiment illimité ?", content: "Absolument, générez autant de vidéos que votre stratégie l'exige." },
+        { id: "q2", title: "Quelle qualité ?", content: "Qualité 4K avec optimisation spécifique pour Instagram et TikTok." },
+        { id: "q3", title: "Besoin de compétences techniques ?", content: "Aucune, notre plateforme est conçue pour une utilisation intuitive." },
       ]}
-      title="Common Questions"
-      description="Learn more about how we scale your content production."
+      title="Questions Fréquentes"
+      description="Tout savoir sur le générateur UGC IA."
       faqsAnimation="blur-reveal"
     />
   </div>
@@ -165,18 +137,13 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactSplitForm
       useInvertedBackground={false}
-      title="Ready to scale your content?"
-      description="Send us your project details, and let's craft something amazing together."
+      title="Prêt à scaler votre vidéo ?"
+      description="Contactez-nous pour une démonstration personnalisée de l'outil."
       inputs={[
-        {
-          name: "name",          type: "text",          placeholder: "Your Name"},
-        {
-          name: "email",          type: "email",          placeholder: "Your Email"},
-        {
-          name: "brand",          type: "text",          placeholder: "Brand Name"},
+        { name: "name", type: "text", placeholder: "Votre Nom" },
+        { name: "email", type: "email", placeholder: "Votre Email" },
       ]}
-      textarea={{
-        name: "message",        placeholder: "Briefly describe your project..."}}
+      textarea={{ name: "message", placeholder: "Votre projet..." }}
       imageSrc="http://img.b2bpic.net/free-photo/spacious-restaurant-with-wooden-details_1203-568.jpg"
     />
   </div>
@@ -184,25 +151,11 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterSimple
       columns={[
-        {
-          title: "Company",          items: [
-            {
-              label: "About",              href: "#about"},
-            {
-              label: "Services",              href: "#features"},
-          ],
-        },
-        {
-          title: "Support",          items: [
-            {
-              label: "Contact",              href: "#contact"},
-            {
-              label: "FAQ",              href: "#faq"},
-          ],
-        },
+        { title: "Solution", items: [{ label: "Fonctionnalités", href: "#features" }, { label: "Tarifs", href: "#contact" }] },
+        { title: "Support", items: [{ label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }] },
       ]}
-      bottomLeftText="© 2024 UGC Creator Hub."
-      bottomRightText="All rights reserved."
+      bottomLeftText="© 2025 UGC IA Generator."
+      bottomRightText="Tous droits réservés."
     />
   </div>
       </ReactLenis>
