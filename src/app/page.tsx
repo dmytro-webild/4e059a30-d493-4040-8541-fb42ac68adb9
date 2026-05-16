@@ -53,7 +53,7 @@ export default function LandingPage() {
       description="Boost your brand presence with authentic, high-converting video content created by professional UGC creators. We deliver quality, speed, and results."
       buttons={[
         {
-          text: "Start Project",          href: "#contact"},
+          text: "Get Your UGC Strategy",          href: "#contact"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/man-developing-photos-darkroom-side-view_23-2149893870.jpg"
     />
